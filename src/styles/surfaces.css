@@ -1,0 +1,83 @@
+.hero-glow {
+  position: absolute;
+  top: 8%;
+  right: -12%;
+  width: min(55vw, 720px);
+  height: min(72vh, 680px);
+  background:
+    linear-gradient(135deg, transparent, rgba(255, 106, 26, 0.18), transparent 72%),
+    linear-gradient(90deg, transparent, rgba(255, 154, 92, 0.12));
+  filter: blur(22px);
+  pointer-events: none;
+}
+
+.intro-curtain {
+  position: fixed;
+  z-index: 80;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  background: var(--background);
+}
+
+.intro-mark {
+  font-size: clamp(3rem, 12vw, 8rem);
+  font-weight: 800;
+  letter-spacing: -0.1em;
+}
+
+.intro-mark span {
+  color: var(--accent);
+}
+
+.hero-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 430px);
+  margin: auto;
+}
+.hero-detail {
+  display: grid;
+  min-height: 74px;
+  place-content: center;
+  gap: 0.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.9rem;
+  background: rgba(8, 8, 8, 0.55);
+  padding: 0.5rem;
+  color: var(--muted);
+  font-size: 0.62rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.hero-detail svg {
+  margin-inline: auto;
+  color: var(--accent-soft);
+}
+.light-section {
+  background: var(--light-background);
+}
+.tech-tag,
+.light-tech-tag {
+  border-radius: 999px;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 650;
+}
+.tech-tag {
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  color: var(--muted);
+}
+.light-tech-tag {
+  border: 1px solid rgba(18, 18, 18, 0.15);
+  color: var(--light-foreground);
+}
+.credential-card {
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  background: var(--surface-elevated);
+  padding: 1.75rem;
+}

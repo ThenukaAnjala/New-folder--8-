@@ -1,0 +1,108 @@
+.preview-grid {
+  animation: previewGridDrift 18s linear infinite;
+}
+
+.preview-core {
+  animation: previewCorePulse 5s ease-in-out infinite;
+}
+
+.preview-horizon {
+  position: absolute;
+  inset: auto -20% 26% 18%;
+  height: 1px;
+  transform: rotate(-12deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+  animation: horizonGlide 8s ease-in-out infinite;
+}
+
+.preview-card-strip {
+  display: grid;
+  max-width: 330px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.preview-card-strip span,
+.preview-console {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.22);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.preview-card-strip span {
+  min-height: 58px;
+  border-radius: 0.8rem;
+}
+
+.preview-console {
+  margin-top: 0.75rem;
+  width: min(310px, 86%);
+  border-radius: 1rem;
+  padding: 0.75rem;
+}
+
+.preview-console span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.68rem;
+}
+
+.preview-console span + span {
+  margin-top: 0.42rem;
+}
+
+.preview-console i {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+}
+
+.preview-metric {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  color: rgba(255, 255, 255, 0.26);
+  font-size: 4rem;
+  font-weight: 780;
+  line-height: 0.8;
+  text-transform: uppercase;
+}
+
+@keyframes previewGridDrift {
+  to {
+    background-position: 36px 36px;
+  }
+}
+
+@keyframes previewCorePulse {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes horizonGlide {
+  50% {
+    transform: translateY(-10px) rotate(-12deg);
+  }
+}
+
+@media (max-width: 639px) {
+  .preview-metric {
+    font-size: 2.8rem;
+  }
+  .preview-card-strip {
+    max-width: 240px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preview-grid,
+  .preview-core,
+  .preview-horizon {
+    animation: none;
+  }
+}

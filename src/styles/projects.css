@@ -1,0 +1,96 @@
+.project-preview {
+  position: relative;
+  height: 100%;
+  min-height: 290px;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: #232323;
+}
+.preview-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.45;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+.preview-core {
+  position: absolute;
+  top: 18%;
+  left: 20%;
+  width: 60%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: blur(3px);
+}
+.preview-learning {
+  background: linear-gradient(140deg, #17334a, #10151e 55%, #2a1710);
+}
+.preview-learning .preview-core {
+  background: radial-gradient(circle at 34% 30%, #a4dcff, #31628d 38%, transparent 68%);
+}
+.preview-chili {
+  background: linear-gradient(140deg, #352515, #14231c 64%, #101410);
+}
+.preview-chili .preview-core {
+  background: radial-gradient(circle, #ea7550, #6e3c22 40%, transparent 67%);
+}
+.preview-elephant {
+  background: linear-gradient(140deg, #282037, #101d28 65%, #19130c);
+}
+.preview-elephant .preview-core {
+  background: radial-gradient(circle, #d6b46e, #5d536f 42%, transparent 68%);
+}
+.preview-tea {
+  background: linear-gradient(140deg, #173126, #111a14 55%, #392716);
+}
+.preview-tea .preview-core {
+  background: radial-gradient(circle, #96c663, #365a36 43%, transparent 68%);
+}
+.preview-factory {
+  background: linear-gradient(140deg, #3a2a1c, #1d2630 62%, #111);
+}
+.preview-factory .preview-core {
+  background: radial-gradient(circle, #e6a361, #6d5141 40%, transparent 68%);
+}
+.preview-label {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.16);
+  padding: 0.35rem 0.55rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.preview-window {
+  display: flex;
+  width: min(230px, 70%);
+  gap: 0.35rem;
+  border-radius: 0.85rem;
+  background: rgba(0, 0, 0, 0.36);
+  padding: 0.55rem;
+}
+.preview-window span {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.65);
+}
+.secondary-project {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  background: var(--surface-elevated);
+}
+.secondary-project .project-preview {
+  min-height: 230px;
+  border-radius: 0;
+}
+@media (max-width: 639px) {
+  .project-preview {
+    min-height: 250px;
+  }
+}

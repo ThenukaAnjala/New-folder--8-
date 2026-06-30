@@ -1,0 +1,29 @@
+@media (max-width: 639px) {
+  .hero-title {
+    letter-spacing: -0.075em;
+  }
+  .hero-visual {
+    max-width: 320px;
+  }
+  .project-preview {
+    min-height: 250px;
+  }
+  .hero-detail {
+    min-height: 60px;
+    font-size: 0.57rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

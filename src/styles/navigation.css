@@ -1,0 +1,96 @@
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  padding: 0.75rem 1.05rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+.button-primary {
+  background: var(--accent);
+  color: white;
+}
+.button-primary:hover {
+  background: #e9580e;
+}
+.button-secondary {
+  border: 1px solid var(--border);
+  color: var(--foreground);
+}
+.button-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.nav-link {
+  color: var(--muted);
+  font-size: 0.84rem;
+  transition: color 180ms ease;
+}
+.nav-link:hover {
+  color: var(--foreground);
+}
+.header-cta {
+  border-radius: 999px;
+  background: var(--foreground);
+  color: var(--background);
+  padding: 0.55rem 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+.menu-button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--foreground);
+}
+.mobile-nav-link {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1rem 0;
+  font-size: 2.25rem;
+  font-weight: 650;
+  letter-spacing: -0.06em;
+}
+.scroll-progress {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  transform-origin: 0%;
+  background: var(--accent);
+}
+
+.inline-link,
+.icon-link {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--foreground);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.inline-link {
+  color: var(--accent-soft);
+}
+.icon-link {
+  color: var(--muted);
+  transition: color 180ms ease;
+}
+.icon-link:hover {
+  color: var(--foreground);
+}

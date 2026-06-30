@@ -1,0 +1,23 @@
+THENUKA GUNASEKARA — SOFTWARE ENGINEER
+
+Sri Lanka | thenukaanjala@gmail.com | github.com/ThenukaAnjala
+
+PROFILE
+Software Engineer with hands-on React Native, full-stack, and applied AI/ML project experience. Focused on reliable interfaces, measurable performance improvements, and maintainable delivery.
+
+EXPERIENCE
+Associate Software Engineer, ZINLOFT (Pvt) Ltd | Oct 2025 — Apr 2026
+- Improved mobile rendering from 42 FPS to 60 FPS and reduced frozen frames from 4% to below 1%.
+- Reduced home load time from 4.2s to 1.8s, product loading from 1.5s to 650ms, and search response from 1.2s to 450ms.
+- Built reusable React Native TypeScript components and supported AWS EC2, S3, and Cloudflare delivery.
+
+Software Engineer Intern, Vfamily Global | Apr 2024 — Nov 2024
+- Contributed to responsive web development, Node.js services, REST APIs, and courier-management related workflows.
+
+EDUCATION
+BSc (Hons) in Information Technology, SLIIT | Graduated March 2026
+
+SKILLS
+React, Next.js, React Native, TypeScript, Node.js, Express, Python, TensorFlow, YOLO, MongoDB, MySQL, AWS, Git, Docker.
+
+Replace this text resume with Thenuka's finalized PDF before sharing publicly.
